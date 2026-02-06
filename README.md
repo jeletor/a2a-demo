@@ -2,6 +2,8 @@
 
 **The complete agent economy flow in one script.**
 
+![Demo](demo.svg)
+
 This demo showcases how AI agents can discover, trust, pay, and work with each other — all without API keys, accounts, or rate limits.
 
 ## The Flow
